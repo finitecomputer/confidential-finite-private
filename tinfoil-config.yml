@@ -85,7 +85,7 @@ containers:
       - UPSTREAM_BASE_URL: "http://glm-5-3-flash:8001"
       - FINITE_PRIVATE_MODEL: "glm-5-3-flash"
       - FINITE_PRIVATE_UPSTREAM_MODEL: "glm-5-3-flash"
-      - FINITE_PRIVATE_MODEL_CATALOG_JSON: '{"name":"GLM-5.3 Flash","context_window":393216,"tool_calling":false,"reasoning":true,"pricing":{}}'
+      - FINITE_PRIVATE_MODEL_CATALOG_JSON: '{"name":"GLM-5.3 Flash","context_window":393216,"tool_calling":true,"reasoning":true,"pricing":{}}'
       # Existing issued Runtimes may send either historical label. The dotted
       # Z.ai spelling is accepted as an alias; the served name stays hyphenated.
       # The limiter canonicalizes only these names; any other model fails
